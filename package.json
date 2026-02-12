@@ -1,5 +1,5 @@
 {
-  "name": "@roxybrowser/playwright-mcp",
+  "name": "@iflow-mcp/roxybrowserlabs-roxybrowser-playwright-mcp",
   "version": "0.0.5",
   "description": "Playwright Tools for MCP",
   "type": "module",
@@ -76,6 +76,6 @@
     "rimraf": "^6.0.1"
   },
   "bin": {
-    "roxybrowser-mcp-server-playwright": "cli.js"
+    "iflow-mcp-roxybrowserlabs-roxybrowser-playwright-mcp": "cli.js"
   }
 }
